@@ -1,3 +1,7 @@
 Welcome to the ppi-splitting-pipeline wiki!
 
-![alt](https://raw.githubusercontent.com/bionetslab/ppi-splitting-pipeline/refs/heads/main/metro_map.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bionetslab/ppi-splitting-pipeline/refs/heads/main/metro_maps/metro_map_ppi_dark.svg?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bionetslab/ppi-splitting-pipeline/refs/heads/main/metro_maps/metro_map_ppi_light.svg?v=5">
+  <img alt="PPI Pipeline Overview" src="https://raw.githubusercontent.com/bionetslab/ppi-splitting-pipeline/refs/heads/main/metro_maps/metro_map_ppi_dark.svg?v=5">
+</picture>
